@@ -1,4 +1,4 @@
-# Breast-Cancer-Detection-Using-Thermography-With-Machine-Learning-and-Deep-Learning
+# Breast-Cancer-Detection-Using-Thermography-Through-Machine-Learning-and-Deep-Learning
 Breast cancer remains one of the leading causes of cancer related deaths among women globally. Early detection is critical for improving survival rates and saving premature victims from obtaining it.  
 
 # BREAST CANCER DETECTION
